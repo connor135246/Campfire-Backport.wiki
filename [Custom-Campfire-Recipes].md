@@ -23,7 +23,7 @@ _minecraft:rotten_flesh@4/minecraft:leather@2_
 _minecraft:stick/minecraft:torch@4/20_
 * **A birch log turns into 2 charcoal after 1 minute:** <br>
 _minecraft:log:2/minecraft:coal:1@2/1200_
-* **4 items in the logWood ore dictionary turns into 5 charcoal after 30 seconds, but only campfires that aren't signal fires:** <br>
+* **4 items in the logWood ore dictionary turns into 5 charcoal after 30 seconds, but only on campfires that aren't signal fires:** <br>
 _ore:logWood@4/minecraft:coal:1@5/600/notsignal_
 * **Any music disc turns into a diamond after 4321 ticks, but only on signal fire campfires:** <br>
 _ore:record/minecraft:diamond/4321/signal_
