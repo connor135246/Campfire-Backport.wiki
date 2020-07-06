@@ -26,7 +26,7 @@ _minecraft:log:2/minecraft:coal:1@2/1200_
 * **4 items in the logWood ore dictionary turns into 5 charcoal after 30 seconds, but only campfires that aren't signal fires:** <br>
 _ore:logWood@4/minecraft:coal:1@5/600/notsignal_
 * **Any music disc turns into a diamond after 4321 ticks, but only on signal fire campfires:** <br>
-_ore:record/minecraft:diamond/4321/onlysignal_
+_ore:record/minecraft:diamond/4321/signal_
 * **An undamaged wooden sword is enchanted with fire aspect II after 5 seconds:** <br>
 _minecraft:wooden_sword:0/minecraft:wooden_sword[ench:20,2]/100_
 * **2 iron pickaxes each enchanted with efficieny of at least level 2 turns into a damaged diamond pickaxe after 5 minutes:** <br>
