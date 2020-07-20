@@ -1,5 +1,5 @@
 # [Custom Campfire Recipes]
-There are 3 sections to this one. Separate each section with a /.
+There are 4 sections to this one. Separate each section with a /.
 * The first section is [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D). "@number" is clamped between 1 and 4.
 * The second section is [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
 * The third section is the cooking time, which is optional. For inputs that are more than one item, all items must have reached this cooking time. If cooking time is not given, it defaults to 600. 
