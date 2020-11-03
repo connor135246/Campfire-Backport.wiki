@@ -39,6 +39,6 @@ Some example recipes:
 
 Tips:
 * Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
-* When using a damageable item as an input, don't forget to set its damage as a wildcard. For example, <minecraft:iron_sword> only applies to undamaged iron swords, but <minecraft:iron_sword:*> applies to iron swords with any amount of damage.
-* To make an input require specific NBT Tags, use .withTag(tag) AND .onlyWithTag(tag). If you only put .withTag(tag), it will be completely ignored. If you only put .onlyWithTag(tag), it won't show up as having the tag in NEI.
-* To make an output have specific NBT Tags, use .withTag(tag).
+* When using a damageable item as an input, don't forget to set its damage as a wildcard. For example, `<minecraft:iron_sword>` only applies to undamaged iron swords, but `<minecraft:iron_sword:*>` applies to iron swords with any amount of damage.
+* To make an input require specific NBT Tags, use `.withTag(tag)` AND `.onlyWithTag(tag)`. If you only put `.withTag(tag)`, it will be completely ignored. If you only put `.onlyWithTag(tag)`, it won't show up as having the tag in NEI.
+* To make an output have specific NBT Tags, use `.withTag(tag)`.
