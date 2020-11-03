@@ -1,0 +1,37 @@
+# CraftTweaker [Campfire Extinguishers / Ignitors]
+Campfire Extinguishers / Ignitors are added with the commands: <br>
+`mods.campfirebackport.addCampfireExtinguisher(String types, IIngredient input, String usageType, @Optional int damageOrReduceBy, @Optional IItemStack output, @Optional boolean leftClick);` <br>
+`mods.campfirebackport.addCampfireIgnitor(String types, IIngredient input, String usageType, @Optional int damageOrReduceBy, @Optional IItemStack output, @Optional boolean leftClick);`
+* `String types` <br>
+The campfire types this extinguisher / ignitor applies to. Must be "regular", "soul", or "both".
+* `IIngredient input` <br>
+The input used to extinguish / ignite the campfire.
+* `String usageType` <br>
+How the input is used up. Must be "damageable", "stackable", or "none".
+If "damageable", the input will be damaged. Use this one if the input has durability.
+If "stackable", the input will be reduced in stack size.
+If "none", neither will happen.
+* `@Optional int damageOrReduceBy` <br>
+How much the input is damaged / reduced by.
+If usageType is "damageable", the input will be damaged by this amount.
+If usageType is "stackable", the input is required to have at least this stack size to be used, and will be reduced in stack size by this amount.
+If usageType is "none", the input won't be damaged or reduced in stack size. The input is still required to have this stack size to be used, however.
+If not included, defaults to 1.
+* `@Optional IItemStack output` <br>
+The item that is returned after extinguishing / igniting. For example, a water bucket returning a bucket.
+If not included, defaults to null.
+* `@Optional boolean leftClick` <br>
+If true, the extinguisher / ignitor is used by left clicking the campfire.
+If false, the extinguisher / ignitor is used by right clicking the campfire.
+If not included, defaults to false.
+Since right clicking a campfire checks for cooking recipes first, you might want to set this to true if the input is also a cooking recipe input.
+
+Some example extinguishers/ignitors:
+* **Right-clicking with an iron hoe extinguishes soul campfires and is damaged by 6 points** <br>
+`mods.campfirebackport.addCampfireExtinguisher("soul", <minecraft:iron_hoe:*>, "damageable", 6);`
+* **Right-clicking with 3 of any glass block ignites campfires and gives the player 2 sand blocks named "Martha"** <br>
+`mods.campfirebackport.addCampfireIgnitor("both", <ore:blockGlass>, "stackable", 3, (<minecraft:sand> * 2).withTag({display: {Name:"Martha"}}));`
+* **Left-clicking with a boat extinguishes regular campfires and gives the player 3 oak planks** <br>
+`mods.campfirebackport.addCampfireExtinguisher("regular", <minecraft:boat>, "stackable", 1, <minecraft:planks> * 3, true);`
+* **Left-clicking with a flint and steel extinguishes soul campfires** <br>
+`mods.campfirebackport.addCampfireExtinguisher("soul", <minecraft:flint_and_steel:*>, "damageable", 1, null, true);`
