@@ -1,4 +1,4 @@
-# [Custom Campfire Recipes]
+# [Campfire Cooking Recipes]
 There are up to 6 sections in this one. Separate each section with a /.
 * The first section is anywhere from one to four [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D), each separated with an &.
 * The second section is the output [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
