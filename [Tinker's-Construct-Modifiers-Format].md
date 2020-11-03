@@ -1,5 +1,5 @@
 # [Tinker's Construct Modifiers Format]
-I'd recommend using TiC Tooltips to see more information about modifiers.
+I'd recommend using the mod TiC Tooltips to see more information about modifiers.
 
 ***
 
