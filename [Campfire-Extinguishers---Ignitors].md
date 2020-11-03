@@ -19,8 +19,6 @@ In the same way, if you remove a dispensable recipe, it won't actually stop bein
 "none" means neither of these things will happen.
 Additionally, you can specify an item to be added to the inventory afterward by putting a >, and then a [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
 
-***
-
 Some example extinguishers/ignitors:
 * **Right-clicking with a snow block turns into 2 snowballs and can be used from a dispenser** <br>
 _right+dispensable/minecraft:snow/stackable>minecraft:snowball@2_
@@ -42,3 +40,16 @@ _right/ImmersiveEngineering:jerrycan[Fluid:"water",MinAmount:1000]/none_
 _right/minecraft:wooden_sword/stackable>minecraft:wooden_sword[ench:20,2]_
 * **Left-clicking with 3 of any stairs enchanted with fire aspect of at least level 3 returns a lit furnace named Oops** <br>
 _left/class:net.minecraft.block.BlockStairs[ench:20,3]/stackable>minecraft:furnace:1{display:{Name:"Oops"}}_
+
+***
+
+Tips:
+* Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
+* Check the console for error messages if your input didn't parse! 
+* The NBT modifier doesn't check for valid NBT formatting! All it checks is that there's something between two {} curly brackets. Error messages will be printed to console if your NBT failed to parse.
+* Recipes and Extinguishers/Ignitors are sorted based on their input. 
+Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, followed by Class inputs, followed by Ore Dictionary inputs, followed by Item inputs that don't specify a meta, followed by Item inputs that do.
+Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.
+When you try to use an item on a campfire, it will use whatever recipe matches first. (Also, Recipes are checked before Extinguishers/Ignitors.) 
+This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific logWood if you'd like.
+Check the order of your recipes by setting the config option #Debug: Print Campfire Recipes to true, or just viewing recipes in NEI.
