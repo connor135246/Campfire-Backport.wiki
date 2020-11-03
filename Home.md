@@ -1,3 +1,4 @@
 # Campfire Backport Wiki
 
-Check the sidebar.
+The Campfire Backport v1.7 wiki.
+Check the sidebar for a list of topics.
