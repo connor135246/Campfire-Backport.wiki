@@ -14,6 +14,7 @@ Like in the Burn Out Timers config, setting it to -1 prevents the campfire from 
 Tips:
 * Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable rule to set their burn out timer. 
 * If no timers apply, campfires will use the value from Burn Out Timers. 
+* You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
 * If you don't know your biome IDs, there are mods such as Tell Me that will output a list for you. Dimension IDs can be found in your saves. Some mods allow you to change biome or dimension IDs in their config.
 
 Some example timers:
