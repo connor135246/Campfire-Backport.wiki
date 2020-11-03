@@ -14,8 +14,6 @@ It can be "signal" or "notsignal" or "any".
 * The sixth section is the byproduct chance, which is optional. It's a decimal number between 0.0 and 1.0 representing the chance for the byproduct.
 If byproduct chance is not given, it defaults to 1.0 (100%).
 
-***
-
 Some example recipes:
 
 * **A raw porkchop turns into a cooked porkchop:** <br>
@@ -50,3 +48,16 @@ _ore:blockGlass[ench:17,4]@3/minecraft:gold_ingot{display:{Name:"Stewart"},ench:
 _[ench:16,1]/minecraft:egg_
 * **3 of any pickaxe turns into a diamond hoe with knockback 10 after 1 second:** <br>
 _tool:pickaxe@3/minecraft:diamond_hoe[ench:19,10]/20_
+
+***
+
+Tips:
+* Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
+* Check the console for error messages if your input didn't parse! 
+* The NBT modifier doesn't check for valid NBT formatting! All it checks is that there's something between two {} curly brackets. Error messages will be printed to console if your NBT failed to parse.
+* Recipes and Extinguishers/Ignitors are sorted based on their input. 
+Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, followed by Class inputs, followed by Ore Dictionary inputs, followed by Item inputs that don't specify a meta, followed by Item inputs that do.
+Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.
+When you try to use an item on a campfire, it will use whatever recipe matches first. (Also, Recipes are checked before Extinguishers/Ignitors.) 
+This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific logWood if you'd like.
+Check the order of your recipes by setting the config option #Debug: Print Campfire Recipes to true, or just viewing recipes in NEI.
