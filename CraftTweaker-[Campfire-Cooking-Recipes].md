@@ -1,0 +1,44 @@
+# CraftTweaker [Campfire Cooking Recipes]
+Campfire cooking recipes are added with the command: <br>
+`mods.campfirebackport.addCampfireRecipe(String types, IIngredient input OR IIngredient[] input, IItemStack output, @Optional Integer cookingTime, @Optional String signalFire, @Optional IItemStack byproduct, @Optional Double byproductChance);`
+* `String types` <br>
+The campfire types this recipe applies to. Must be "regular", "soul", or "both".
+* `IIngredient input` OR `IIngredient[] input` <br>
+Up to 4 inputs in an array, because a campfire has 4 slots.
+If it's just 1 input, you don't have to put it in an array.
+* `IItemStack output `<br>
+The output.
+* `@Optional Integer cookingTime` <br>
+It's the number of ticks until the item cooks. 
+If not included, defaults to 600.
+* `@Optional String signalFire` <br>
+If "signal", the campfire must be a signal fire to cook this recipe.
+If "notsignal", the campfire must NOT be a signal fire to cook this recipe.
+If "any", it doesn't matter.
+If not included, it defaults to "any".
+* `@Optional IItemStack byproduct` <br>
+It's simply another output that can have a chance to be produced.
+* `@Optional Double byproductChance` <br>
+This is the chance for the byproduct to be produced.
+It's a decimal number between 0.0 and 1.0.
+If not included, it defaults to 1.0 (100%).
+
+Some example recipes:
+* **A glass bottle turns into a water bottle after 63 ticks on any campfire** <br>
+_mods.campfirebackport.addCampfireRecipe("both", <minecraft:glass_bottle>, <minecraft:potion>, 63);_
+* **An iron ingot and a gold ingot turn into an emerald on regular campfires** <br>
+_mods.campfirebackport.addCampfireRecipe("regular", [<ore:ingotIron>, <ore:ingotGold>], <minecraft:emerald>);_
+* **A diamond axe turns into two full stacks of redstone after 2 ticks on a soul campfire that isn't a signal fire** <br>
+_mods.campfirebackport.addCampfireRecipe("soul", <minecraft:diamond_axe:*>, <minecraft:redstone> * 64, 2, "notsignal", <minecraft:redstone> * 64);_
+* **4 of any planks turn into 3 diamonds after 4821 ticks on a soul campfire that is a signal fire** <br>
+_mods.campfirebackport.addCampfireRecipe("soul", [<ore:plankWood>, <ore:plankWood>, <ore:plankWood>, <ore:plankWood>], <minecraft:diamond> * 3, 4821, "signal");_
+* **Make an iron ingot with the lore "wibbly wobbly" and have a 50% chance of a gold ingot after 221 ticks by putting a sand (or a red sand) and a dirt (or a podzol) on any campfire** <br>
+_mods.campfirebackport.addCampfireRecipe("both", [<minecraft:sand:*>, <minecraft:dirt:*>], <minecraft:iron_ingot>.withTag({display: {Lore:["wibbly wobbly"]}}), 221, "any", <minecraft:gold_ingot>, 0.5);_
+
+***
+
+Tips:
+* Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
+* When using a damageable item as an input, don't forget to set its damage as a wildcard. For example, <minecraft:iron_sword> only applies to undamaged iron swords, but <minecraft:iron_sword:*> applies to iron swords with any amount of damage.
+* To make an input require specific NBT Tags, use .withTag(tag) AND .onlyWithTag(tag). If you only put .withTag(tag), it will be completely ignored. If you only put .onlyWithTag(tag), it won't show up as having the tag in NEI.
+* To make an output have specific NBT Tags, use .withTag(tag).
