@@ -1,5 +1,5 @@
 # Command
-The command "/campfirebackport" has three subcommands:<br>
+The command "/campfirebackport" has four subcommands:<br>
 * **/campfirebackport dumpinfo** <br>
 _Dumps a text file containing the information on this wiki to the config folder._
 * **/campfirebackport nbt [player] OR /campfirebackport nbt \<x\> \<y\> \<z\>** <br>
