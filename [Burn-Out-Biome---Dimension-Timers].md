@@ -9,14 +9,6 @@ For example, "biome:4&dimension:-1".
 * The third section is the number of ticks until the campfire will burn out.
 Like in the Burn Out Timers config, setting it to -1 prevents the campfire from burning out.
 
-Tips:
-* Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable rule to set their burn out timer. 
-* If no timers apply, campfires will use the value from Burn Out Timers. 
-* You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
-* If you don't know your biome IDs, there are mods such as Tell Me that will output a list for you. Dimension IDs can be found in your saves. Some mods allow you to change biome or dimension IDs in their config.
-
-***
-
 Some example timers:
 * **Soul campfires never burn out in the nether** <br>
 _soul/dimension:-1/-1_
@@ -26,3 +18,11 @@ _regular/biome:6/1200_
 _both/biome:0&dimension:-1/0_
 * **Regular campfires burn out after around an hour in mushroom island biomes that are in the end** <br>
 _regular/dimension:1&biome:14/72000_
+
+***
+
+Tips:
+* Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable rule to set their burn out timer. 
+* If no timers apply, campfires will use the value from Burn Out Timers. 
+* You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
+* If you don't know your biome IDs, there are mods such as Tell Me that will output a list for you. Dimension IDs can be found in your saves. Some mods allow you to change biome or dimension IDs in their config.
