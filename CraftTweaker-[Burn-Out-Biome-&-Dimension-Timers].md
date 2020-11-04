@@ -4,13 +4,13 @@ Burn Out Biome / Dimension Timers are added with the command: <br>
 * `String types` <br>
 The campfire types this timer applies to. Must be "regular", "soul", or "both".
 * `Integer biomeId` <br>
-The ID of the biome this rule should apply to.
+The ID of the biome this rule should apply to. <br>
 If the biome shouldn't matter for this rule, put `null`.
 * `Integer dimensionId` <br>
-The ID of the dimension this rule should apply to.
+The ID of the dimension this rule should apply to. <br>
 If the dimension shouldn't matter for this rule, put `null`.
 * `int timer` <br>
-The number of ticks until the campfire will burn out.
+The number of ticks until the campfire will burn out. <br>
 Like in the Burn Out Timers config, setting it to -1 prevents the campfire from burning out.
 
 Some example timers:
@@ -26,8 +26,8 @@ Some example timers:
 ***
 
 Tips:
+* Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
 * Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable rule to set their burn out timer. 
 * If no timers apply, campfires will use the value from Burn Out Timers. 
 * You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
 * If you don't know your biome IDs, there are mods such as Tell Me that will output a list for you. Dimension IDs can be found in your saves. Some mods allow you to change biome or dimension IDs in their config.
-* Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
