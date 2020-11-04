@@ -4,23 +4,23 @@ Campfire cooking recipes are added with the command: <br>
 * `String types` <br>
 The campfire types this recipe applies to. Must be "regular", "soul", or "both".
 * `IIngredient input` OR `IIngredient[] input` <br>
-Up to 4 inputs in an array, because a campfire has 4 slots.
+Up to 4 inputs in an array, because a campfire has 4 slots. <br>
 If it's just 1 input, you don't have to put it in an array.
 * `IItemStack output `<br>
 The output.
 * `@Optional Integer cookingTime` <br>
-It's the number of ticks until the item cooks. 
+It's the number of ticks until the item cooks.  <br>
 If not included, defaults to 600.
 * `@Optional String signalFire` <br>
-If "signal", the campfire must be a signal fire to cook this recipe.
-If "notsignal", the campfire must NOT be a signal fire to cook this recipe.
-If "any", it doesn't matter.
+If "signal", the campfire must be a signal fire to cook this recipe. <br>
+If "notsignal", the campfire must NOT be a signal fire to cook this recipe. <br>
+If "any", it doesn't matter. <br>
 If not included, it defaults to "any".
 * `@Optional IItemStack byproduct` <br>
 It's simply another output that can have a chance to be produced.
 * `@Optional Double byproductChance` <br>
-This is the chance for the byproduct to be produced.
-It's a decimal number between 0.0 and 1.0.
+This is the chance for the byproduct to be produced. <br>
+It's a decimal number between 0.0 and 1.0. <br>
 If not included, it defaults to 1.0 (100%).
 
 Some example recipes:
