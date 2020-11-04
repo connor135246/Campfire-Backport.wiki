@@ -7,23 +7,23 @@ The campfire types this extinguisher / ignitor applies to. Must be "regular", "s
 * `IIngredient input` <br>
 The input used to extinguish / ignite the campfire.
 * `String usageType` <br>
-How the input is used up. Must be "damageable", "stackable", or "none".
-If "damageable", the input will be damaged. Use this one if the input has durability.
-If "stackable", the input will be reduced in stack size.
+How the input is used up. Must be "damageable", "stackable", or "none". <br>
+If "damageable", the input will be damaged. Use this one if the input has durability. <br>
+If "stackable", the input will be reduced in stack size. <br>
 If "none", neither will happen.
 * `@Optional int damageOrReduceBy` <br>
-How much the input is damaged / reduced by.
-If usageType is "damageable", the input will be damaged by this amount.
-If usageType is "stackable", the input is required to have at least this stack size to be used, and will be reduced in stack size by this amount.
-If usageType is "none", the input won't be damaged or reduced in stack size. The input is still required to have this stack size to be used, however.
+How much the input is damaged / reduced by. <br>
+If usageType is "damageable", the input will be damaged by this amount. <br>
+If usageType is "stackable", the input is required to have at least this stack size to be used, and will be reduced in stack size by this amount. <br>
+If usageType is "none", the input won't be damaged or reduced in stack size. The input is still required to have this stack size to be used, however. <br>
 If not included, defaults to 1.
 * `@Optional IItemStack output` <br>
-The item that is returned after extinguishing / igniting. For example, a water bucket returning a bucket.
+The item that is returned after extinguishing / igniting. For example, a water bucket returning a bucket. <br>
 If not included, defaults to null.
 * `@Optional boolean leftClick` <br>
-If true, the extinguisher / ignitor is used by left clicking the campfire.
-If false, the extinguisher / ignitor is used by right clicking the campfire.
-If not included, defaults to false.
+If true, the extinguisher / ignitor is used by left clicking the campfire. <br>
+If false, the extinguisher / ignitor is used by right clicking the campfire. <br>
+If not included, defaults to false. <br>
 Since right clicking a campfire checks for cooking recipes first, you might want to set this to true if the input is also a cooking recipe input.
 
 Some example extinguishers/ignitors:
