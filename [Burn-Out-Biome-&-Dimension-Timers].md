@@ -1,12 +1,12 @@
 # [Burn Out Biome / Dimension Timers]
 There are 3 sections to this one. Separate each section with a /.
-* The first section is the campfire types this timer applies to.
+* The first section is the campfire types this timer applies to. <br>
 Must be "regular", "soul", or "both".
-* The second section is the biome and/or dimension id.
-Type "biome:id" or "dimension:id". For biomes, the id can't be negative.
-You can give both a biome and dimension id at the same time, by putting an & between.
+* The second section is the biome and/or dimension id. <br>
+Type "biome:id" or "dimension:id". For biomes, the id can't be negative. <br>
+You can give both a biome and dimension id at the same time, by putting an & between. <br>
 For example, "biome:4&dimension:-1".
-* The third section is the number of ticks until the campfire will burn out.
+* The third section is the number of ticks until the campfire will burn out. <br>
 Like in the Burn Out Timers config, setting it to -1 prevents the campfire from burning out.
 
 Some example timers:
