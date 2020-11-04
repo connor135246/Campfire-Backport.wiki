@@ -57,6 +57,7 @@ _tool:pickaxe@3/minecraft:diamond_hoe[ench:19,10]/20_
 Tips:
 * Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
 * Check the console for error messages if your input didn't parse! 
+* The NBT modifier doesn't check for valid NBT formatting! All it checks is that there's something between two {} curly brackets. Error messages will be printed to console if your NBT failed to parse.
 * Recipes and Extinguishers/Ignitors are sorted based on their input.  <br>
 Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, followed by Class inputs, followed by Ore Dictionary inputs, followed by Item inputs that don't specify a meta, followed by Item inputs that do.
 Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.
