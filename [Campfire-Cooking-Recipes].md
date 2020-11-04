@@ -2,16 +2,19 @@
 There are up to 6 sections in this one. Separate each section with a /.
 * The first section is anywhere from one to four [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D), each separated with an &.
 * The second section is the output [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
-* The third section is the cooking time, which is optional. It's the number of ticks until the item cooks. 
-For inputs that are more than one item, all items must have reached this cooking time. 
+* The third section is the cooking time, which is optional. <br> 
+It's the number of ticks until the item cooks. <br>
+For inputs that are more than one item, all items must have reached this cooking time.  <br>
 If cooking time is not given, it defaults to 600. 
-* The fourth section is the signal fire setting, which is optional.
-It can be "signal" or "notsignal" or "any".
-"signal" means the campfire must be a signal fire to cook the item.
-"notsignal" means the campfire must NOT be a signal fire to cook the item.
+* The fourth section is the signal fire setting, which is optional. <br>
+It can be "signal" or "notsignal" or "any". <br>
+"signal" means the campfire must be a signal fire to cook the item. <br>
+"notsignal" means the campfire must NOT be a signal fire to cook the item. <br>
 "any" means it doesn't matter, which is the default.
-* The fifth section is the byproduct [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D), which is optional. It's simply another output that can have a chance to be produced.
-* The sixth section is the byproduct chance, which is optional. It's a decimal number between 0.0 and 1.0 representing the chance for the byproduct.
+* The fifth section is the byproduct [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D), which is optional. <br> 
+It's simply another output that can have a chance to be produced.
+* The sixth section is the byproduct chance, which is optional. <br> 
+It's a decimal number between 0.0 and 1.0 representing the chance for the byproduct. <br>
 If byproduct chance is not given, it defaults to 1.0 (100%).
 
 Some example recipes:
@@ -36,7 +39,7 @@ _ore:logWood@4/minecraft:coal:1@5/600/notsignal_
 _minecraft:brown_mushroom&minecraft:red_mushroom&minecraft:bowl/minecraft:mushroom_stew/63/signal_
 * **1 bucket of milk, 1 wheat, 1 sugar, and 1 egg turns into a cake, and returns a bucket:** <br>
 _minecraft:milk_bucket&minecraft:wheat&minecraft:sugar&minecraft:egg/minecraft:cake/600/any/minecraft:bucket_
-* **1 carrot and 3 gold nuggets turns into a golden carrot** <br>
+* **1 carrot and 3 gold nuggets turns into a golden carrot:** <br>
 _minecraft:carrot&minecraft:gold_nugget@3/minecraft:golden_carrot_
 * **An undamaged wooden sword is enchanted with fire aspect II after 5 seconds:** <br>
 _minecraft:wooden_sword:0/minecraft:wooden_sword[ench:20,2]/100_
@@ -54,10 +57,9 @@ _tool:pickaxe@3/minecraft:diamond_hoe[ench:19,10]/20_
 Tips:
 * Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
 * Check the console for error messages if your input didn't parse! 
-* The NBT modifier doesn't check for valid NBT formatting! All it checks is that there's something between two {} curly brackets. Error messages will be printed to console if your NBT failed to parse.
-* Recipes and Extinguishers/Ignitors are sorted based on their input. 
+* Recipes and Extinguishers/Ignitors are sorted based on their input.  <br>
 Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, followed by Class inputs, followed by Ore Dictionary inputs, followed by Item inputs that don't specify a meta, followed by Item inputs that do.
 Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.
 When you try to use an item on a campfire, it will use whatever recipe matches first. (Also, Recipes are checked before Extinguishers/Ignitors.) 
-This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific logWood if you'd like.
+This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific logWood if you'd like. <br>
 Check the order of your recipes by setting the config option #Debug: Print Campfire Recipes to true, or just viewing recipes in NEI.
