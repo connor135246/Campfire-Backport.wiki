@@ -26,7 +26,7 @@ Some example timers:
 ***
 
 Tips:
-* Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
+* You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
 * Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable rule to set their burn out timer. 
 * If no timers apply, campfires will use the value from Burn Out Timers. 
 * You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
