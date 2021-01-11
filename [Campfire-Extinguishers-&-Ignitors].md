@@ -52,4 +52,4 @@ Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, fo
 Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.
 When you try to use an item on a campfire, it will use whatever recipe matches first. (Also, Recipes are checked before Extinguishers/Ignitors.) 
 This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific logWood if you'd like. <br>
-Check the order of your recipes by setting the config option #Debug: Print Campfire Recipes to true, or just viewing recipes in NEI.
+Check the order of your recipes by setting the config option `#Debug: Print Campfire Recipes` to true, or just viewing recipes in NEI.
