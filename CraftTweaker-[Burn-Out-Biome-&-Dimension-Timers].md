@@ -15,13 +15,13 @@ Like in the Burn Out Timers config, setting it to -1 prevents the campfire from 
 
 Some example timers:
 * **Soul campfires never burn out in the nether** <br>
-`mods.campfirebackport.addBurnOutRule("soul", null, -1, -1);`
+`mods.campfirebackport.addBurnOutTimer("soul", null, -1, -1);`
 * **Regular campfires burn out after around a minute in swamp biomes** <br>
-`mods.campfirebackport.addBurnOutRule("regular", 6, null, 1200);`
+`mods.campfirebackport.addBurnOutTimer("regular", 6, null, 1200);`
 * **All campfires burn out immediately in ocean biomes that are in the nether** <br>
-`mods.campfirebackport.addBurnOutRule("both", 0, -1, 0);`
+`mods.campfirebackport.addBurnOutTimer("both", 0, -1, 0);`
 * **Regular campfires burn out after around an hour in mushroom island biomes that are in the end** <br>
-`mods.campfirebackport.addBurnOutRule("regular", 14, 1, 72000);`
+`mods.campfirebackport.addBurnOutTimer("regular", 14, 1, 72000);`
 
 ***
 
