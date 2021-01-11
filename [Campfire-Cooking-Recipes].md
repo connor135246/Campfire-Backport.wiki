@@ -1,6 +1,6 @@
 # [Campfire Cooking Recipes]
-There are up to 6 sections in this one. Separate each section with a /.
-* The first section is anywhere from one to four [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D), each separated with an &.
+There are up to 6 sections in this one. Separate each section with a `/`.
+* The first section is anywhere from one to four [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D), each separated with an `&`.
 * The second section is the output [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
 * The third section is the cooking time, which is optional. <br> 
 It's the number of ticks until the item cooks. <br>
@@ -63,4 +63,4 @@ Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, fo
 Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.
 When you try to use an item on a campfire, it will use whatever recipe matches first. (Also, Recipes are checked before Extinguishers/Ignitors.) 
 This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific logWood if you'd like. <br>
-Check the order of your recipes by setting the config option #Debug: Print Campfire Recipes to true, or just viewing recipes in NEI.
+Check the order of your recipes by setting the config option `#Debug: Print Campfire Recipes` to true, or just viewing recipes in NEI.
