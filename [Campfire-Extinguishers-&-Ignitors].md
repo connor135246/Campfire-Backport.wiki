@@ -1,5 +1,5 @@
 # [Campfire Extinguishers / Ignitors]
-There are 3 sections to this one. Separate each section with a /.
+There are 3 sections to this one. Separate each section with a `/`.
 * The first section is the way this extinguisher / ignitor can be used. <br>
 It can be `left` or `right`, for left click or right click. <br>
 Since right clicking a campfire checks for cooking recipes first, you might want to set this to `left` if the input is also a cooking recipe input. <br>
