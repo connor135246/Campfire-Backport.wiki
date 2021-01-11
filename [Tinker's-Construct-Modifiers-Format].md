@@ -4,7 +4,7 @@ I'd recommend using the mod TiC Tooltips to see more information about modifiers
 ***
 
 * **General Format:** <br>
-_[Tinkers:[I:{integer modifiers}B:{byte modifiers}F:{float modifiers}IA:{integer array modifiers}]_ <br>
+_`[Tinkers:[I:{integer modifiers}B:{byte modifiers}F:{float modifiers}IA:{integer array modifiers}]`_ <br>
 Each section is optional, but they must be in the order Integer, Byte, Float, Integer Array. Each section can contain multiple modifiers separated by commas. Below are the supported modifiers organized by section.
 * **Integer Modifiers:** These can be any integer, almost always positive. They will match items with the given value or greater. <br>
 > HarvestLevel <br>
@@ -31,20 +31,20 @@ Each section is optional, but they must be in the order Integer, Byte, Float, In
 > 	ModAntiSpider (Called Bane of Arthropods in the tooltip. 4 Fermented Spider Eyes per modifier slot) <br>
 > 	Lapis (Called Luck in the tooltip. Fortune for pickaxes, Looting for swords. 450 Lapis Lazuli is the maximum) <br>
  <br>
-Any arbitrary modifier should work as long as you put it in the correct section. The above modifiers will look nicer in NEI though.
+Any arbitrary modifier added by other mods should work as long as you put it in the correct section. The above modifiers will look nicer in NEI though.
 
 ***
 
 Some examples:
 * **Matches any Tinker's Construct tool:** <br>
-_[Tinkers:[]]_
+`[Tinkers:[]]`
 * **Matches any tool that's had at least one Blaze Powder added to it:** <br>
-_[Tinkers:[I:{Fiery:1}]]_
+`[Tinkers:[I:{Fiery:1}]]`
 * **Matches any tool with Auto-Smelt:** <br>
-_[Tinkers:[B:{Lava:1}]]_
+`[Tinkers:[B:{Lava:1}]]`
 * **Matches any tool that isn't broken:** <br>
-_[Tinkers:[B:{Broken:0}]]_
+`[Tinkers:[B:{Broken:0}]]`
 * **Matches a tool that's Jagged, with at least one Redstone added to it, with a Diamond added to it, and with a Harvest Level of at least 1 (stone pickaxe level):** <br>
-_[Tinkers:[I:{HarvestLevel:1}B:{Diamond:1}F:{Shoddy:-1.0}IA:{Redstone:1}]]_
+`[Tinkers:[I:{HarvestLevel:1}B:{Diamond:1}F:{Shoddy:-1.0}IA:{Redstone:1}]]`
 * **Matches a tool that's Stonebound 2, with Auto-Smelt, with Beheading 1 or greater, with a Ball of Moss added to it, with at least one full modifier of Fiery (25 Blaze Powder), and with at least half a modifier of Knockback (5 Pistons):** <br>
-_[Tinkers:[I:{Beheading:1,Moss:3,Fiery:25}B:{Lava:1}F:{Shoddy:2.0,Knockback:0.5}]]_
+`[Tinkers:[I:{Beheading:1,Moss:3,Fiery:25}B:{Lava:1}F:{Shoddy:2.0,Knockback:0.5}]]`
