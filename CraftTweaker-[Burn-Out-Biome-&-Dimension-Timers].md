@@ -19,7 +19,7 @@ Some example timers:
 * **Regular campfires burn out after around a minute in swamp biomes** <br>
 `mods.campfirebackport.addBurnOutTimer("regular", 6, null, 1200);`
 * **All campfires burn out immediately in ocean biomes that are in the nether** <br>
-`mods.campfirebackport.addBurnOutTimer("both", 0, -1, 0);`
+`mods.campfirebackport.addBurnOutTimer("both", 0, -1, 1);`
 * **Regular campfires burn out after around an hour in mushroom island biomes that are in the end** <br>
 `mods.campfirebackport.addBurnOutTimer("regular", 14, 1, 72000);`
 
