@@ -15,7 +15,7 @@ Some example timers:
 * **Regular campfires burn out after around a minute in swamp biomes** <br>
 `regular/biome:6/1200`
 * **All campfires burn out immediately in ocean biomes that are in the nether** <br>
-`both/biome:0&dimension:-1/0`
+`both/biome:0&dimension:-1/1`
 * **Regular campfires burn out after around an hour in mushroom island biomes that are in the end** <br>
 `regular/dimension:1&biome:14/72000`
 
