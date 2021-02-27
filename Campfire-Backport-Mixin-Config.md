@@ -1,0 +1,18 @@
+# Campfire Backport Mixin Config
+
+The config file `campfirebackportmixins.cfg` lets you toggle which mixins will be used. <br>
+There's no in-game GUI for this config, and Minecraft must be restarted if you want to change the settings. <br>
+If you're using the no-mixins version of Campfire Backport (the version number ends with -NM), this file won't exist. <br> <br>
+Here's an overview of the mixins:
+* Vanilla Mixins <br>
+    `EntityPotion`: thrown splash potions will extinguish campfires near where they land <br>
+    `EntitySmallFireball`: small fireballs (like those shot by blazes, or from dispensers with fire charges) will ignite campfires they hit <br>
+    `PathFinder`: entities will try to avoid lit campfires when pathfinding, and will be able to path properly over unlit campfires <br>
+* Witchery Mixins <br>
+_In order for these mixins to be applied, the witchery .jar has to be discovered before Minecraft launches._<br>
+_Avoid renaming the witchery .jar! If the filename doesn't include "witchery" in it somewhere, the .jar will not be found by Campfire Backport and mixins can't be applied._<br>
+    `TileEntityCauldron`: campfires will be able to heat up witch's cauldrons just like fire <br>
+    `TileEntityKettle`: campfires will be able to heat up kettles just like fire <br>
+* Thaumcraft Mixins <br>
+    `TileCrucible`: campfires will be able to heat up crucibles just like fire and lava <br>
+    `TileThaumatorium`: campfires will be able to heat up thaumatoriums just like fire and lava
