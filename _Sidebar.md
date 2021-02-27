@@ -1,6 +1,7 @@
 # Table of Contents
 * [Home](https://github.com/connor135246/Campfire-Backport/wiki)
-* [Command](https://github.com/connor135246/Campfire-Backport/wiki/Command)<br>
+* [Command](https://github.com/connor135246/Campfire-Backport/wiki/Command)
+* [Campfire Backport Mixin Config](https://github.com/connor135246/Campfire-Backport/wiki/Campfire-Backport-Mixin-Config)
 ## Campfire Backport CraftTweaking
 It can be nice to use [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) instead of the config to better organize your recipes. (Must be CraftTweaker v3.1.0 or later!)
 * [[Campfire Cooking Recipes]](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BCampfire-Cooking-Recipes%5D)
