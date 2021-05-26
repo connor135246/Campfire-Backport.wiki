@@ -23,7 +23,7 @@ Some example extinguishers/ignitors:
 * **Right-clicking with a snow block turns into 2 snowballs and can be used from a dispenser** <br>
 `right+dispensable/minecraft:snow/stackable>minecraft:snowball@2`
 * **Right-clicking with a milk bucket turns into an empty bucket** <br>
-`right/minecraft:milk_bucket/stackable>minecraft:bucket`
+`right/minecraft:milk_bucket/stackable`
 * **Left-clicking with any sword enchanted with fire aspect and can be used from a dispenser** <br>
 `left+dispensable/class:net.minecraft.item.ItemSword[ench:20,1]/damageable`
 * **Right-clicking with any shovel and can be used from a dispenser** <br>
@@ -34,8 +34,8 @@ Some example extinguishers/ignitors:
 `left+dispensable/ore:stickWood@5/stackable`
 * **Left-clicking with a bow enchanted with flame damages it by 10 points** <br>
 `left/minecraft:bow[ench:50,1]@10/damageable`
-* **Right-clicking with immersive engineering's jerrycan with at least 1000 mB of water (uses the water)** <br>
-`right/ImmersiveEngineering:jerrycan[Fluid:"water",MinAmount:1000]/none`
+* **Right-clicking with a Thermal Expansion tank with at least 1000 mB of water (uses the water)** <br>
+`right/ThermalExpansion:Tank[Fluid:"water",MinAmount:1000]/none`
 * **Right-clicking with a wooden sword returns a wooden sword enchanted with fire aspect** <br>
 `right/minecraft:wooden_sword/stackable>minecraft:wooden_sword[ench:20,2]`
 * **Left-clicking with 3 of any stairs enchanted with fire aspect of at least level 3 returns a lit furnace named Oops** <br>
