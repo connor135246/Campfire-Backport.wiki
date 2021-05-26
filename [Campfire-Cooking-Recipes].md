@@ -37,8 +37,8 @@ Some example recipes:
 `ore:logWood@4/minecraft:coal:1@5/600/notsignal`
 * **1 brown mushroom, 1 red mushroom, and 1 bowl turns into mushroom stew after 63 ticks, but only on signal fire campfires:** <br>
 `minecraft:brown_mushroom&minecraft:red_mushroom&minecraft:bowl/minecraft:mushroom_stew/63/signal`
-* **1 bucket of milk, 1 wheat, 1 sugar, and 1 egg turns into a cake, and returns a bucket:** <br>
-`minecraft:milk_bucket&minecraft:wheat&minecraft:sugar&minecraft:egg/minecraft:cake/600/any/minecraft:bucket`
+* **1 bucket of milk, 1 wheat, 1 sugar, and 1 egg turns into a cake:** <br>
+`minecraft:milk_bucket&minecraft:wheat&minecraft:sugar&minecraft:egg/minecraft:cake/600`
 * **1 carrot and 3 gold nuggets turns into a golden carrot:** <br>
 `minecraft:carrot&minecraft:gold_nugget@3/minecraft:golden_carrot`
 * **An undamaged wooden sword is enchanted with fire aspect II after 5 seconds:** <br>
