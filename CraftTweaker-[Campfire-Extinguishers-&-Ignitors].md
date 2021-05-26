@@ -41,5 +41,6 @@ Some example extinguishers/ignitors:
 Tips:
 * Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
 * When using a damageable item as an input, don't forget to set its damage as a wildcard. For example, `<minecraft:iron_sword>` only applies to undamaged iron swords, but `<minecraft:iron_sword:*>` applies to iron swords with any amount of damage.
-* To make an input require specific NBT Tags, use `.withTag(tag)` AND `.onlyWithTag(tag)`. If you only put `.withTag(tag)`, it will be completely ignored. If you only put `.onlyWithTag(tag)`, it won't show up as having the tag in NEI.
-* To make an output have specific NBT Tags, use `.withTag(tag)`.
+* Wildcard inputs will display in NEI as a written book.
+* If you want to use NBT tags in your recipe inputs, check out [[Working with NBT Tags in CraftTweaker]](https://github.com/connor135246/Campfire-Backport/wiki/%5BWorking-with-NBT-Tags-in-CraftTweaker%5D).
+* If you want to use fluids in your recipe inputs, check out [[Working with Fluid Containers in CraftTweaker]](https://github.com/connor135246/Campfire-Backport/wiki/%5BWorking-with-Fluid-Containers-in-CraftTweaker%5D).
