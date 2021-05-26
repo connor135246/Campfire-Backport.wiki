@@ -22,8 +22,8 @@ But this will refer to Golden Shovels whose only enchantment is Unbreaking at ex
 So some specific NBT things have been given a special format you can type it in to test in a more lenient way. <br>
 For enchantments, that format is _`[ench:id,minlevel]`_. <br>
 For example, `minecraft:golden_shovel[ench:34,1]` refers to any Golden Shovel that has an Unbreaking enchantment of at least level 1, and may or may not have other NBT. <br>
-Another special NBT format is the Fluid Container format, for items that hold fluids: _`[Fluid:"fluidname",MinAmount:minamount]`_. <br>
-For example, `examplemod:fluidcontainer[Fluid:"water",MinAmount:1000]` will check for at least 1000 mB of water in the fluidcontainer item from the mod examplemod. <br>
+Another special NBT format is the fluid format, for items that hold fluids: _`[Fluid:"fluidname",MinAmount:minamount]`_. <br>
+For example, `ThermalExpansion:Tank[Fluid:"water",MinAmount:1000]` will check for at least 1000 mB of water in a fluid tank item from Thermal Expansion. <br>
 The last NBT format is even more special than the others. This one can only exist on its own, without an Item/Ore/tool/Class. <br>
 It's the Tinker's Construct Modifiers format. It allows you to check whether a Tinker's tool has specific modifiers on it. <br>
 This one's rather complicated, so it gets its own section. See [[Tinker's Construct Modifiers Format]](https://github.com/connor135246/Campfire-Backport/wiki/%5BTinker's-Construct-Modifiers-Format%5D). <br>
