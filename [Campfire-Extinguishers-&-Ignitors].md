@@ -20,10 +20,10 @@ In the same way, if you remove a dispensable recipe, it won't actually stop bein
 Additionally, you can specify an item to be added to the inventory afterward by putting a >, and then a [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
 
 Some example extinguishers/ignitors:
-* **Right-clicking with a snow block turns into 2 snowballs and can be used from a dispenser** <br>
-`right+dispensable/minecraft:snow/stackable>minecraft:snowball@2`
 * **Right-clicking with a milk bucket turns into an empty bucket** <br>
 `right/minecraft:milk_bucket/stackable`
+* **Right-clicking with a snow block turns into 2 snowballs and can be used from a dispenser** <br>
+`right+dispensable/minecraft:snow/stackable>minecraft:snowball@2`
 * **Left-clicking with any sword enchanted with fire aspect and can be used from a dispenser** <br>
 `left+dispensable/class:net.minecraft.item.ItemSword[ench:20,1]/damageable`
 * **Right-clicking with any shovel and can be used from a dispenser** <br>
