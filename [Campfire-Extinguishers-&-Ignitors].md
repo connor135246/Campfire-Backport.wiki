@@ -17,7 +17,7 @@ In the same way, if you remove a dispensable recipe, it won't actually stop bein
 `damageable` means the item used will be damaged by the `@number` from the [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D). <br>
 `stackable` means the item used will be reduced in stack size by the `@number` from the [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D). <br>
 `none` means neither of these things will happen. <br>
-Additionally, you can specify an item to be added to the inventory afterward by putting a >, and then a [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
+Additionally, you can specify an item to be added to the inventory afterward by putting a `>`, and then a [[Custom Output]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Output%5D).
 
 Some example extinguishers/ignitors:
 * **Right-clicking with a milk bucket turns into an empty bucket** <br>
