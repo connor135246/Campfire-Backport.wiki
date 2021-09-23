@@ -27,7 +27,9 @@ If not included, defaults to false. <br>
 Since right clicking a campfire checks for cooking recipes first, you might want to set this to true if the input is also a cooking recipe input.
 
 Some example extinguishers/ignitors:
-* **Right-clicking with an iron hoe extinguishes soul campfires and is damaged by 6 points** <br>
+* **Right-clicking with a milk bucket extinguishes campfires and gives the player back an empty bucket** <br>
+`mods.campfirebackport.addCampfireExtinguisher("both", <minecraft:milk_bucket>, "stackable");`
+* **Right-clicking with an iron hoe extinguishes soul campfires and damages the item by 6 points** <br>
 `mods.campfirebackport.addCampfireExtinguisher("soul", <minecraft:iron_hoe:*>, "damageable", 6);`
 * **Right-clicking with 3 of any glass block ignites campfires and gives the player 2 sand blocks named "Martha"** <br>
 `mods.campfirebackport.addCampfireIgnitor("both", <ore:blockGlass>, "stackable", 3, (<minecraft:sand> * 2).withTag({display: {Name:"Martha"}}));`
