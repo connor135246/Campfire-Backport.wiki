@@ -18,7 +18,7 @@ If usageType is "stackable", the input is required to have at least this stack s
 If usageType is "none", the input won't be damaged or reduced in stack size. The input is still required to have this stack size to be used, however. <br>
 If not included, defaults to 1.
 * `@Optional IItemStack output` <br>
-The item that is returned after extinguishing / igniting. For example, a water bucket returning a bucket. <br>
+A byproduct that is given to the player after extinguishing / igniting. <br>
 If not included, defaults to null.
 * `@Optional boolean leftClick` <br>
 If true, the extinguisher / ignitor is used by left clicking the campfire. <br>
