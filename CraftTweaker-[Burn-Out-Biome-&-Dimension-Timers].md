@@ -4,14 +4,14 @@ Burn Out Biome / Dimension Timers are added with the command: <br>
 * `String types` <br>
 The campfire types this timer applies to. Must be "regular", "soul", or "both".
 * `Integer biomeId` <br>
-The ID of the biome this rule should apply to. <br>
-If the biome shouldn't matter for this rule, put `null`.
+The ID of the biome this timer should apply to. <br>
+If the biome shouldn't matter for this timer, put `null`.
 * `Integer dimensionId` <br>
-The ID of the dimension this rule should apply to. <br>
-If the dimension shouldn't matter for this rule, put `null`.
+The ID of the dimension this timer should apply to. <br>
+If the dimension shouldn't matter for this timer, put `null`.
 * `int timer` <br>
 The number of ticks until the campfire will burn out. <br>
-Like in the Burn Out Timers config, setting it to -1 prevents the campfire from burning out.
+Like in the Burn Out Timers config option, setting it to -1 prevents the campfire from burning out.
 
 Some example timers:
 * **Soul campfires never burn out in the nether** <br>
@@ -27,8 +27,8 @@ Some example timers:
 
 Tips:
 * You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
-* Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable rule to set their burn out timer. 
-* If no timers apply, campfires will use the value from Burn Out Timers. 
+* Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable timer to set their burn out timer. 
+* If no timers apply, campfires will use the value from the Burn Out Timers config option. 
 * If you change a burn out timer, campfires that are already in the world won't realize immediately. Break and place them again for them to update.
 * If you don't know your biome/dimension IDs, the command "/campfirebackport locationinfo" will tell you the IDs of your current dimension and biome. <br>
 Also, there are mods such as Tell Me that will output a complete list of biome IDs for you. Dimension IDs can be found in your saves. Note that some mods allow you to change biome or dimension IDs in their config.
