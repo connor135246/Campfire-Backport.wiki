@@ -2,20 +2,22 @@
 Campfire cooking recipes are added with the command: <br>
 `mods.campfirebackport.addCampfireRecipe(String types, IIngredient input OR IIngredient[] input, IItemStack output, @Optional Integer cookingTime, @Optional String signalFire, @Optional IItemStack byproduct, @Optional Double byproductChance);`
 * `String types` <br>
-The campfire types this recipe applies to. Must be "regular", "soul", or "both".
+The campfire types this recipe applies to. Must be `"regular"`, `"soul"`, or `"both"`.
 * `IIngredient input` OR `IIngredient[] input` <br>
 Up to 4 inputs in an array, because a campfire has 4 slots. <br>
 If it's just 1 input, you don't have to put it in an array.
 * `IItemStack output `<br>
 The output.
 * `@Optional Integer cookingTime` <br>
-It's the number of ticks until the item cooks.  <br>
-If not included, defaults to 600.
+It's the number of ticks until the item cooks. <br>
+For inputs that are more than one item, all items must have reached this cooking time. <br>
+If not included, or set to `null`, the recipe will use the default cooking time. <br>
+The default cooking time is 600 ticks (30 seconds), but it can be changed in the config. <br>
 * `@Optional String signalFire` <br>
-If "signal", the campfire must be a signal fire to cook this recipe. <br>
-If "notsignal", the campfire must NOT be a signal fire to cook this recipe. <br>
-If "any", it doesn't matter. <br>
-If not included, it defaults to "any".
+If `"signal"`, the campfire must be a signal fire to cook this recipe. <br>
+If `"notsignal"`, the campfire must NOT be a signal fire to cook this recipe. <br>
+If `"any"`, it doesn't matter. <br>
+If not included, it defaults to `"any"`.
 * `@Optional IItemStack byproduct` <br>
 It's simply another output that can have a chance to be produced.
 * `@Optional Double byproductChance` <br>
@@ -30,6 +32,8 @@ Some example recipes:
 `mods.campfirebackport.addCampfireRecipe("regular", [<ore:ingotIron>, <ore:ingotGold>], <minecraft:emerald>);`
 * **A diamond axe turns into two full stacks of redstone after 2 ticks on a soul campfire that isn't a signal fire** <br>
 `mods.campfirebackport.addCampfireRecipe("soul", <minecraft:diamond_axe:*>, <minecraft:redstone> * 64, 2, "notsignal", <minecraft:redstone> * 64);`
+* **1 brown mushroom, 1 red mushroom, and 1 bowl turns into mushroom stew, but only on signal fire campfires** <br>
+`mods.campfirebackport.addCampfireRecipe("both", [<minecraft:brown_mushroom>, <minecraft:red_mushroom>, <minecraft:bowl>], <minecraft:mushroom_stew>, null, "signal");`
 * **4 of any planks turn into 3 diamonds after 4821 ticks on a soul campfire that is a signal fire** <br>
 `mods.campfirebackport.addCampfireRecipe("soul", [<ore:plankWood>, <ore:plankWood>, <ore:plankWood>, <ore:plankWood>], <minecraft:diamond> * 3, 4821, "signal");`
 * **Make an iron ingot with the lore "wibbly wobbly" and have a 50% chance of a gold ingot after 221 ticks by putting a sand (or a red sand) and a dirt (or a podzol) on any campfire** <br>
