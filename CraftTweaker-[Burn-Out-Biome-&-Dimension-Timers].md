@@ -2,7 +2,7 @@
 Burn Out Biome / Dimension Timers are added with the command: <br>
 `addBurnOutTimer(String types, Integer biomeId, Integer dimensionId, int timer);`
 * `String types` <br>
-The campfire types this timer applies to. Must be "regular", "soul", or "both".
+The campfire types this timer applies to. Must be `"regular"`, `"soul"`, or `"both"`.
 * `Integer biomeId` <br>
 The ID of the biome this timer should apply to. <br>
 If the biome shouldn't matter for this timer, put `null`.
@@ -10,7 +10,7 @@ If the biome shouldn't matter for this timer, put `null`.
 The ID of the dimension this timer should apply to. <br>
 If the dimension shouldn't matter for this timer, put `null`.
 * `int timer` <br>
-The number of ticks until the campfire will burn out. <br>
+The number of ticks until the campfire will burn out. 20 ticks is 1 second. <br>
 Like in the Burn Out Timers config option, setting it to -1 prevents the campfire from burning out.
 
 Some example timers:
