@@ -6,7 +6,7 @@ Must be `regular`, `soul`, or `both`.
 Type `biome:id` or `dimension:id`. <br>
 You can give both a biome and dimension ID at the same time, by putting an `&` between. <br>
 For example, `biome:4&dimension:-1`.
-* The third section is the number of ticks until the campfire will burn out. <br>
+* The third section is the number of ticks until the campfire will burn out. 20 ticks is 1 second. <br>
 Like in the Burn Out Timers config option, setting it to -1 prevents the campfire from burning out.
 
 Some example timers:
