@@ -12,7 +12,8 @@ For example, if you add `+dispensable` to a fire charge, dispensers will no long
 This is just because of the way dispenser behaviours work in minecraft. <br>
 IMPORTANT: Dispenser behaviours are ONLY registered when the game is loaded! <br>
 When you add a dispensable recipe from the in-game config screen, it won't actually be dispensable until you quit and reload! <br>
-In the same way, if you remove a dispensable recipe, it won't actually stop being dispensable until you quit and reload!
+In the same way, if you remove a dispensable recipe, it won't actually stop being dispensable until you quit and reload! <br>
+Also, dispenser behaviours are registered before any CraftTweaker scripts are run! So if you add "+dispensable" to an Ore Dictionary input but also try to change the contents of that Ore Dictionary entry in CraftTweaker, the dispenser behaviours will only be added to whatever was in that Ore Dictionary entry before you changed it.
 * The third section is what should happen after extinguishing / igniting the campfire. <br>
 `damageable` means the item used will be damaged by the `@number` from the [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D). <br>
 `stackable` means the item used will be reduced in stack size by the `@number` from the [[Custom Input]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCustom-Input%5D). <br>
