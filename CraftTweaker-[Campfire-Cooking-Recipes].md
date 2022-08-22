@@ -43,6 +43,7 @@ Some example recipes:
 
 Tips:
 * Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
+* Cooking times in NEI are rounded to an easily readable number of seconds or minutes. Holding Shift will display times in exact ticks.
 * When using a damageable item as an input, don't forget to set its damage as a wildcard. For example, `<minecraft:iron_sword>` only applies to undamaged iron swords, but `<minecraft:iron_sword:*>` applies to iron swords with any amount of damage.
 * Wildcard inputs will display in NEI as a written book.
 * If you want to use NBT tags in your recipe inputs, check out [[Working with NBT Tags in CraftTweaker]](https://github.com/connor135246/Campfire-Backport/wiki/%5BWorking-with-NBT-Tags-in-CraftTweaker%5D).
