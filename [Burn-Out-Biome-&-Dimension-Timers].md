@@ -23,6 +23,8 @@ Some example timers:
 
 Tips:
 * You'll be able to see the currently applicable burn out timer in NEI under Extinguishers / Ignitors.
+* WAILA will show a tooltip if the campfire you're looking at is currently burning out. The message changes depending on how long is left.
+* You can reignite campfires that are currently burning out using any Campfire Ignitor. This resets their burn out timer.
 * Make sure you put your timers in order of highest priority to lowest priority. Campfires will use the first applicable timer to set their burn out timer. 
 * If no timers apply, campfires will use the value from the Burn Out Timers config option. 
 * If you change a burn out timer, campfires that are already in the world won't realize immediately. Break and place them again for them to update.
