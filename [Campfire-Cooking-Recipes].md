@@ -57,6 +57,7 @@ Some example recipes:
 
 Tips:
 * Pressing the "uses" hotkey when hovering over a campfire in NEI will bring up all Recipes and Extinguishers / Ignitors.
+* Cooking times in NEI are rounded to an easily readable number of seconds or minutes. Holding Shift will display times in exact ticks.
 * Check the console for error messages if your input didn't parse! 
 * The NBT modifier doesn't check for valid NBT formatting! All it checks is that there's something between two {} curly brackets. Error messages will be printed to console if your NBT failed to parse.
 * Recipes and Extinguishers/Ignitors are sorted based on their input.  <br>
