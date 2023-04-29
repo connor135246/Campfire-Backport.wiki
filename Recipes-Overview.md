@@ -20,7 +20,7 @@ There are also some config options related to recipes that can't be changed from
 By default, a few cooking recipes and extinguishers/ignitors are defined in the config. Also, **Auto Recipe Discovery** is turned on.  
 
 **_You can't remove recipes with CraftTweaker, so to remove the default recipes you have to delete them from the config._**  
-Default cooking recipes are defined in **Custom Recipes (Regular)**. **Auto Recipe Discovery** is set to "both" by default.  
+Default cooking recipes are defined in **Custom Recipes (Regular)**. Cooking recipes are also added by **Auto Recipe Discovery** which defaults to "both".  
 Default extinguishers are defined in **Custom Extinguishers (Regular)**.  
 Default ignitors are defined in **Custom Ignitors (Regular)**.
 
