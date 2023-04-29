@@ -4,14 +4,17 @@
 * [Command](https://github.com/connor135246/Campfire-Backport/wiki/Command)
 * [v1.9 Recipe Changes](https://github.com/connor135246/Campfire-Backport/wiki/v1.9-Recipe-Changes)
 * [Campfire Backport Mixin Config](https://github.com/connor135246/Campfire-Backport/wiki/Campfire-Backport-Mixin-Config)
-## Campfire Backport CraftTweaking
+## CraftTweaker & Config
+* ### [Recipes Overview](https://github.com/connor135246/Campfire-Backport/wiki/Recipes-Overview)  
+* ### [Burn Out Overview](https://github.com/connor135246/Campfire-Backport/wiki/Burn-Out-Overview)
+### Campfire Backport CraftTweaking
 Here's how to use [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) for your recipes. (Use CraftTweaker v3.1.0 or later!)
 * [[Campfire Cooking Recipes]](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BCampfire-Cooking-Recipes%5D)
 * [[Campfire Extinguishers / Ignitors]](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BCampfire-Extinguishers-&-Ignitors%5D)
 * [[Burn Out Biome / Dimension Timers]](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BBurn-Out-Biome-&-Dimension-Timers%5D)
 * [[Working with NBT Tags in CraftTweaker]](https://github.com/connor135246/Campfire-Backport/wiki/%5BWorking-with-NBT-Tags-in-CraftTweaker%5D)
 * [[Working with Fluid Containers in CraftTweaker]](https://github.com/connor135246/Campfire-Backport/wiki/%5BWorking-with-Fluid-Containers-in-CraftTweaker%5D)
-## Campfire Backport Config Settings in Detail
+### Campfire Backport Config Settings in Detail
 In most cases, it'll be easier and cleaner to do these with [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker). <br> <br>
 **Specific Formats**
 * [[Campfire Cooking Recipes]](https://github.com/connor135246/Campfire-Backport/wiki/%5BCampfire-Cooking-Recipes%5D)
