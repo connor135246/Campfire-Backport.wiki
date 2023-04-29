@@ -1,11 +1,12 @@
 # Burn Out Overview
 Burn out is a mechanic where campfires will extinguish on their own after a certain amount of time. It's disabled by default.  
-You can set burn out timers to apply globally or only apply in certain biomes / dimensions. You can also set campfires to burn out in rain.
 
-CraftTweaker allows you to add:
+## CraftTweaker
+You can add burn out timers with CraftTweaker:
 * [Burn Out Biome / Dimension Timers (CraftTweaker)](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BBurn-Out-Biome-&-Dimension-Timers%5D)
 
-They can also be added in the config without CraftTweaker:
+## Config
+You can add burn out timers in the config without CraftTweaker:
 * [Burn Out Biome / Dimension Timers (Config)](https://github.com/connor135246/Campfire-Backport/wiki/%5BBurn-Out-Biome-&-Dimension-Timers%5D)
 
 There are many config options related to burn out that can't be changed from CraftTweaker.
