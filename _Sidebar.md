@@ -5,6 +5,7 @@
 * [v1.9 Recipe Changes](https://github.com/connor135246/Campfire-Backport/wiki/v1.9-Recipe-Changes)
 * [Campfire Backport Mixin Config](https://github.com/connor135246/Campfire-Backport/wiki/Campfire-Backport-Mixin-Config)
 ## CraftTweaker & Config
+Read these first!
 * ### [Recipes Overview](https://github.com/connor135246/Campfire-Backport/wiki/Recipes-Overview)  
 * ### [Burn Out Overview](https://github.com/connor135246/Campfire-Backport/wiki/Burn-Out-Overview)
 ### Campfire Backport CraftTweaking
