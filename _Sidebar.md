@@ -6,8 +6,8 @@
 * [Campfire Backport Mixin Config](https://github.com/connor135246/Campfire-Backport/wiki/Campfire-Backport-Mixin-Config)
 ## CraftTweaker & Config
 Intro to CraftTweaker and Config recipes.
-* ### [Recipes Overview](https://github.com/connor135246/Campfire-Backport/wiki/Recipes-Overview)  
-* ### [Burn Out Overview](https://github.com/connor135246/Campfire-Backport/wiki/Burn-Out-Overview)
+* [Recipes Overview](https://github.com/connor135246/Campfire-Backport/wiki/Recipes-Overview)  
+* [Burn Out Overview](https://github.com/connor135246/Campfire-Backport/wiki/Burn-Out-Overview)
 ### Campfire Backport CraftTweaking
 Here's how to use [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) for your recipes. (Use CraftTweaker v3.1.0 or later!)
 * [[Campfire Cooking Recipes]](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BCampfire-Cooking-Recipes%5D)
