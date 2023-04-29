@@ -1,11 +1,13 @@
 # Recipes Overview
 You can add custom cooking recipes and custom extinguishers/ignitors to the campfire.  
 
-CraftTweaker allows you to add:
+## CraftTweaker
+You can add cooking recipes and extinguishers/ignitors with CraftTweaker:
 * [Campfire Cooking Recipes (CraftTweaker)](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BCampfire-Cooking-Recipes%5D)
 * [Campfire Extinguishers / Ignitors (CraftTweaker)](https://github.com/connor135246/Campfire-Backport/wiki/CraftTweaker-%5BCampfire-Extinguishers-&-Ignitors%5D)  
 
-They can also be added in the config without CraftTweaker:
+## Config
+You can add cooking recipes and extinguishers/ignitors in the config without CraftTweaker:
 * [Campfire Cooking Recipes (Config)](https://github.com/connor135246/Campfire-Backport/wiki/%5BCampfire-Cooking-Recipes%5D)
 * [Campfire Extinguishers / Ignitors (Config)](https://github.com/connor135246/Campfire-Backport/wiki/%5BCampfire-Extinguishers-&-Ignitors%5D)  
 
@@ -19,7 +21,8 @@ There are also some config options related to recipes that can't be changed from
 
 By default, a few cooking recipes and extinguishers/ignitors are defined in the config. Also, **Auto Recipe Discovery** is turned on.  
 
-**_You can't remove recipes with CraftTweaker, so to remove the default recipes you have to delete them from the config._**  
+## Removing Recipes
+You can't remove recipes with CraftTweaker, so to remove the default recipes you have to delete them from the config.  
 * Default cooking recipes are defined in **Custom Recipes (Regular)**. Cooking recipes are also added by **Auto Recipe Discovery** which defaults to "both".  
 * Default extinguishers are defined in **Custom Extinguishers (Regular)**.  
 * Default ignitors are defined in **Custom Ignitors (Regular)**.
