@@ -1,4 +1,6 @@
 # Campfire Backport Wiki
 
 The Campfire Backport **v1.10** wiki.
-Check the sidebar for a list of topics.
+Check the sidebar for a list of topics.  
+
+To get started with custom recipes, read the [Recipes Overview](https://github.com/connor135246/Campfire-Backport/wiki/Recipes-Overview).
