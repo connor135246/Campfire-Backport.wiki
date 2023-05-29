@@ -1,5 +1,6 @@
 # Table of Contents
 * [Home](https://github.com/connor135246/Campfire-Backport/wiki)
+* [Features Overview](https://github.com/connor135246/Campfire-Backport/wiki/Features-Overview)
 * [EnviroMine Compatibility](https://github.com/connor135246/Campfire-Backport/wiki/EnviroMine-Compatibility)
 * [Command](https://github.com/connor135246/Campfire-Backport/wiki/Command)
 * [v1.9 Recipe Changes](https://github.com/connor135246/Campfire-Backport/wiki/v1.9-Recipe-Changes)
