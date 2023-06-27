@@ -14,6 +14,10 @@ _Avoid renaming mod .jar files! If the filename doesn't include the mod name (ig
   * Witchery Mixins <br>
     `TileEntityCauldron`: campfires will be able to heat up witch's cauldrons just like fire <br>
     `TileEntityKettle`: campfires will be able to heat up kettles just like fire <br>
+    `symbols.Incendio`: the Incendio symbol can ignite campfires <br>
+    `symbols.Aguamenti`: the Aguamenti symbol can extinguish campfires <br>
+    `brews.EntitySplatter`: the projectiles created by the Flame brew can ignite campfires <br>
+    `brews.Extinguish`: the Extinguish brew can extinguish campfires <br>
   * Thaumcraft Mixins <br>
     `TileCrucible`: campfires will be able to heat up crucibles just like fire and lava <br>
     `TileThaumatorium`: campfires will be able to heat up thaumatoriums just like fire and lava
