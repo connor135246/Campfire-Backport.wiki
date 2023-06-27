@@ -65,9 +65,12 @@ Compatibilities with other mods:
 - Campfires can be lit and extinguished by wands using vis.
 - Campfires can be scanned by thaumometers for aspects.
 - Campfires can heat up crucibles/thaumatoriums.
+- Campfires can be extinguised with water arrows and ignited with fire arrows.
 
 **Witchery:**
 - Campfires can heat up kettles and witch's cauldrons.
+- Campfires can be extinguished with the Extinguish brew and ignited with the Flame brew.
+- Campfires can be extinguished with the Aguamenti symbol and ignited with the Incendio symbol.
 
 **Botania:**
 - Campfires can be lit by mana bursts fired using a Kindle Lens.
