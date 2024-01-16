@@ -40,8 +40,8 @@ Nearly all of these settings can be set for both campfires, regular only, soul o
 - **Set Respawn:** If set, you can right-click on lit campfires with an empty hand while holding shift to set your spawn point. You can also set it so campfires burn out when you use them to respawn (by default, signal fires won't burn out). Based on [Home Camp](https://www.curseforge.com/minecraft/mc-mods/home-camp).
 - **Colorful Campfire Smoke:** If set, campfires will have coloured smoke based on the block below them when they have a redstone signal. Based on [Colorful Campfire Smoke](https://www.curseforge.com/minecraft/mc-mods/colorful-campfire-smoke).
 - **Vis Costs:** Set the Aqua/Ignis vis costs for extinguishing/igniting campfires with wands from [Thaumcraft](https://www.curseforge.com/minecraft/mc-mods/thaumcraft).
-- **Burn Out Timers:** Set a timer for how long campfires stay lit before burning out automatically. By default, signal fires won't burn out.
-- **Burn Out Biome/Dimension Timers:** Set biome and/or dimension specific Burn Out Timers. You can also use [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) (v3.1.0 or later) to set timers. For more information, see [Burn Out Overview](https://github.com/connor135246/Campfire-Backport/wiki/Burn-Out-Overview).
+- **Burn Out Timers:** Set a timer for how long campfires stay lit before burning out automatically. By default, signal fires won't burn out. For more information, see [Burn Out Overview](https://github.com/connor135246/Campfire-Backport/wiki/Burn-Out-Overview).
+- **Burn Out Biome/Dimension Timers:** Set biome and/or dimension specific Burn Out Timers. You can also use [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) (v3.1.0 or later) to set timers.
 - **Burn to Nothing:** Set a probability for a campfire to break when it burns out from Burn Out Timers, Put Out by Rain, or Set Respawn.
 - **Burn Out As An Item:** If set, campfires will count down their Burn Out Timers even as an item in your inventory or an item on the ground.
 - **Campfire Drops:** Set the item that a campfire drops when broken without Silk Touch.
