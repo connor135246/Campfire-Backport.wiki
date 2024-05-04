@@ -81,6 +81,7 @@ Compatibilities with other mods:
 
 **Netherlicious:**
 - Soul campfires can be crafted with Soul Soil.
+- You can craft foxfire campfires and shadow campfires. Most config options that apply to soul campfires will apply to these as well.
 
 **CraftTweaker:**
 - Campfire recipes, extinguishers/ignitors, and burn out timers can be made using CraftTweaker (v3.1.0 or later). See [Recipes Overview](https://github.com/connor135246/Campfire-Backport/wiki/Recipes-Overview).
