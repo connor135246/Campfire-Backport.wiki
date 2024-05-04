@@ -8,7 +8,7 @@ The campfire types this extinguisher / ignitor applies to. Must be `"regular"`, 
 The input used to extinguish / ignite the campfire.
 * `String usageType` <br>
 How the input is used up. Must be `"damageable"`, `"stackable"`, or `"none"`. <br>
-If `"damageable"`, the input will be damaged. Use this one if the input has durability. <br>
+If `"damageable"`, attempts to damage the input. Use this one if the input has durability. <br>
 If `"stackable"`, the input will be reduced in stack size. <br>
 If `"none"`, neither will happen.
 * `@Optional int damageOrReduceBy` <br>
