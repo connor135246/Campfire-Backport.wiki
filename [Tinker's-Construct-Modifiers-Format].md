@@ -4,7 +4,7 @@ I'd recommend using the mod TiC Tooltips to see more information about modifiers
 ***
 
 * **General Format:** <br>
-_`[Tinkers:[I:{integer modifiers}B:{byte modifiers}F:{float modifiers}IA:{integer array modifiers}]`_ <br>
+_`[Tinkers:[I:{integer modifiers}B:{byte modifiers}F:{float modifiers}IA:{integer array modifiers}]]`_ <br>
 Each section is optional, but they must be in the order Integer, Byte, Float, Integer Array. Each section can contain multiple modifiers separated by commas. Below are the supported modifiers organized by section.
 * **Integer Modifiers:** These can be any integer, almost always positive. They will match items with the given value or greater. <br>
 > HarvestLevel <br>
