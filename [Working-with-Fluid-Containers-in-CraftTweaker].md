@@ -30,5 +30,3 @@ Some examples of this method:
     `mods.campfirebackport.addCampfireIgnitor("both", <ThermalExpansion:Tank:*>.transformFluid("lava", 150), "none");`  
 - **After 600 ticks, 1000 mB of water and 1000 mB of lava are consumed from two items to make obsidian**  
     `mods.campfirebackport.addCampfireRecipe("both", [<*>.transformFluid("lava", 1000), <*>.transformFluid("water", 1000)], <minecraft:obsidian>, 600);`  
-- **You can craft water blocks out of anything containing 1000 mB of water**  
-    `recipes.addShapeless(<minecraft:water>, [<*>.transformFluid("water", 1000)]);`  
