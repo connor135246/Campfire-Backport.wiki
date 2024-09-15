@@ -31,7 +31,7 @@ Nearly all of these settings can be set for both campfires, regular only, soul o
 - **Charcoal Only:** Removes the ability to craft regular campfires using coal. Turn it on if being able to turn coal into charcoal (by crafting with coal and then placing and breaking) is a problem in your modpack.
 - **Soul Soil Only (Netherlicious):** If [Netherlicious](https://www.curseforge.com/minecraft/mc-mods/netherlicious) is installed, removes the ability to craft soul campfires using soul sand. Turn it on if being able to turn soul sand into soul soil (by crafting with soul sand and then placing and breaking) is a problem in your modpack.
 - **Automation:** Lets blocks such as hoppers insert items into campfires from the sides.
-- **Regeneration Campfires:** If set, lit campfires will apply a regeneration effect to nearby players. You can choose the regeneration level, timer on effect, radius of effect, and how often it's applied.
+- **Regeneration Campfires:** If set, lit campfires will apply a regeneration effect to nearby players. You can choose the regeneration level, timer on effect, range of effect, and how often it's applied. Signal fires have 50% further range.
 - **Silk Touch Needed:** Whether silk touch is required to get the campfire block back.
 - **Unlit by Default:** If set, the crafting recipe will make unlit campfires, which must be lit after being placed. Breaking a lit campfire will drop an unlit one.
 - **Remember Lit/Unlit State:** If set, breaking a campfire will drop it in whatever state it was in when broken, regardless of the setting of Unlit by Default.
