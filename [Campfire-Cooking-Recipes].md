@@ -65,5 +65,4 @@ Tips:
 Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, followed by Class inputs, followed by tool class inputs, followed by Ore Dictionary inputs, followed by Item inputs that don't specify a meta, followed by Item inputs that do.  
 Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.  
 When you try to use an item on a campfire, it will use whatever recipe matches first. (Also, Recipes are checked before Extinguishers/Ignitors.)  
-This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific item in logWood if you'd like.  
 Check the order of your recipes by viewing recipes in NEI, or setting the config option #Debug: Print Campfire Recipes to true.
