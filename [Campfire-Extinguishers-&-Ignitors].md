@@ -35,8 +35,10 @@ Some example extinguishers/ignitors:
 `left+dispensable/ore:stickWood@5/stackable`
 * **Left-clicking with a bow enchanted with flame damages it by 10 points** <br>
 `left/minecraft:bow[ench:50,1]@10/damageable`
-* **Right-clicking with a Thermal Expansion tank with at least 1000 mB of water (uses the water)** <br>
-`right/ThermalExpansion:Tank[Fluid:"water",MinAmount:1000]/none`
+* **Right-clicking with a Thermal Expansion tank with at least 1000 mB of water (drains the water afterwards)** <br>
+`right/ThermalExpansion:Tank[Fluid:"water",DrainAmount:1000]/none`
+* **Right-clicking with a Thermal Expansion tank with capacity for up to 1000 mB of lava (fills with lava afterwards)** <br>
+`right/ThermalExpansion:Tank[Fluid:"lava",FillAmount:1000]/none`
 * **Right-clicking with a wooden sword returns a wooden sword enchanted with fire aspect** <br>
 `right/minecraft:wooden_sword/stackable>minecraft:wooden_sword[ench:20,2]`
 * **Left-clicking with 3 of any stairs enchanted with fire aspect of at least level 3 returns a lit furnace named Oops** <br>
@@ -53,5 +55,4 @@ Tips:
 Recipes created by Auto Recipe Discovery are lowest, followed by Data inputs, followed by Class inputs, followed by tool class inputs, followed by Ore Dictionary inputs, followed by Item inputs that don't specify a meta, followed by Item inputs that do.  
 Within each of these categories, inputs with NBT data have higher priority, and inputs that use more than one item have the most priority.  
 When you try to use an item on a campfire, it will use whatever recipe matches first. (Also, Recipes are checked before Extinguishers/Ignitors.)  
-This allows you to have, for example, an Ore Dictionary recipe that applies to every logWood, but allows you to override it for specific item in logWood if you'd like.  
 Check the order of your recipes by viewing recipes in NEI, or setting the config option #Debug: Print Campfire Recipes to true.
